@@ -1,0 +1,59 @@
+{
+  "real_model": {
+    "path": "runs\\e1_tt100k_baseline\\weights\\best.pt",
+    "note": "epoch10 checkpoint, 30-epoch training still running",
+    "map50": 0.058224865670859716,
+    "map50_95": 0.032382661121202486,
+    "precision": 0.30733029596800987,
+    "recall": 0.10214288220764065,
+    "per_class_map50": {
+      "speed_limit_20": 0.013470951311425351,
+      "speed_limit_30": 0.045169909913633746,
+      "speed_limit_50": 0.01520209716484717,
+      "speed_limit_60": 0.04002909730388483,
+      "speed_limit_80": 0.02434927401320535,
+      "speed_limit_100": 0.06648380073880313,
+      "speed_limit_120": 0.03320214613683707,
+      "prohibitory_no_entry": 0.13844386130138786,
+      "prohibitory_no_parking": 0.0268821945665337,
+      "prohibitory_no_overtaking": 0.017918454960828216,
+      "warning_curve": 0.18720670643635678,
+      "warning_pedestrian": 0.010604179393068283,
+      "mandatory_direction": 0.12405520576506965,
+      "stop": 0.0,
+      "roundabout": 0.20518492743150635,
+      "other_sign": 0.0866899266686646,
+      "blank_sign": 0.00046351570350664206,
+      "error_sign": 0.012691333265916302
+    }
+  },
+  "synthetic_model": {
+    "model": "C:\\Users\\loser\\WorkBuddy\\spaces\\2026_11_25_14-49-52\\traffic-sign-detection\\models\\best.pt",
+    "split": "test",
+    "imgsz": 320,
+    "map50": 0.0002897724350339865,
+    "map50_95": 0.00016365121917784654,
+    "precision": 0.002286901399548904,
+    "recall": 0.001235926980440394,
+    "per_class_map50": {
+      "speed_limit_20": 0.0,
+      "speed_limit_30": 0.001429247915146952,
+      "speed_limit_50": 0.000569502866605597,
+      "speed_limit_60": 0.0010453791423745314,
+      "speed_limit_80": 0.0007485965924781755,
+      "speed_limit_100": 0.00023310895071206462,
+      "speed_limit_120": 0.00026830227013964345,
+      "prohibitory_no_entry": 0.00014745381743954718,
+      "prohibitory_no_parking": 7.90118513939345e-05,
+      "prohibitory_no_overtaking": 2.8854137721966178e-05,
+      "warning_curve": 1.6026866969302263e-05,
+      "warning_pedestrian": 0.0,
+      "mandatory_direction": 0.00039530054951138915,
+      "stop": 0.0,
+      "roundabout": 0.00020408352954912046,
+      "other_sign": 5.1035340569533446e-05,
+      "blank_sign": 0.0,
+      "error_sign": 0.0
+    }
+  }
+}

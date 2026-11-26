@@ -1,0 +1,39 @@
+# YOLO 数据集配置（28 类：交通标识 20 类 + 道路元素 8 类）
+# path: 数据集根目录。ultralytics 将相对 path 相对于 settings 里的 datasets 目录解析，
+#       易错位，故此处用绝对路径（请按实际部署位置调整）。
+path: C:/Users/loser/WorkBuddy/spaces/2026_11_25_14-49-52/traffic-sign-detection/dataset/yolo
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 28
+names:
+  0: speed_limit_20
+  1: speed_limit_30
+  2: speed_limit_50
+  3: speed_limit_60
+  4: speed_limit_80
+  5: speed_limit_100
+  6: speed_limit_120
+  7: prohibitory_no_entry
+  8: prohibitory_no_parking
+  9: prohibitory_no_overtaking
+  10: warning_curve
+  11: warning_pedestrian
+  12: mandatory_direction
+  13: pedestrian_crossing
+  14: stop
+  15: yield
+  16: roundabout
+  17: other_sign
+  18: blank_sign
+  19: error_sign
+  20: pedestrian
+  21: vehicle
+  22: bicycle
+  23: zebra_crossing
+  24: traffic_light_red
+  25: traffic_light_green
+  26: traffic_light_yellow
+  27: traffic_light_off

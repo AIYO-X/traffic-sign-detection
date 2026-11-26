@@ -1,0 +1,53 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.env
+.env.local
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Node / 前端 =====
+node_modules/
+frontend/dist/
+dist/
+.vite/
+*.tsbuildinfo
+
+# ===== 构建与打包产物 =====
+build/
+dist/
+*.spec.bak
+
+# ===== 模型权重（大文件，按需用 Git LFS 或自行管理）=====
+# 保留 models/best.pt 提交（约 5MB），预训练权重与训练产物不提交
+yolo11n.pt
+yolo11s.pt
+*.pt.bak
+training/runs/
+training/reports/
+
+# ===== 数据集（原始数据与转换产物，体积巨大，不入库）=====
+dataset/raw/
+dataset/yolo/images/
+dataset/yolo/labels/
+dataset/yolo/_anomaly_cache/
+dataset/*.zip
+dataset/*.json
+
+# ===== 系统与编辑器 =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== 测试产物 =====
+test_detect.jpg

@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-11-26T18:43:30",
+  "split": "test",
+  "imgsz": 320,
+  "models": {
+    "合成数据模型": {
+      "model": "C:\\Users\\loser\\WorkBuddy\\spaces\\2026_11_25_14-49-52\\traffic-sign-detection\\models\\best.pt",
+      "split": "test",
+      "imgsz": 320,
+      "map50": 0.0002897724350339865,
+      "map50_95": 0.00016365121917784654,
+      "precision": 0.002286901399548904,
+      "recall": 0.001235926980440394,
+      "per_class_map50": {
+        "speed_limit_20": 0.0,
+        "speed_limit_30": 0.001429247915146952,
+        "speed_limit_50": 0.000569502866605597,
+        "speed_limit_60": 0.0010453791423745314,
+        "speed_limit_80": 0.0007485965924781755,
+        "speed_limit_100": 0.00023310895071206462,
+        "speed_limit_120": 0.00026830227013964345,
+        "prohibitory_no_entry": 0.00014745381743954718,
+        "prohibitory_no_parking": 7.90118513939345e-05,
+        "prohibitory_no_overtaking": 2.8854137721966178e-05,
+        "warning_curve": 1.6026866969302263e-05,
+        "warning_pedestrian": 0.0,
+        "mandatory_direction": 0.00039530054951138915,
+        "stop": 0.0,
+        "roundabout": 0.00020408352954912046,
+        "other_sign": 5.1035340569533446e-05,
+        "blank_sign": 0.0,
+        "error_sign": 0.0
+      }
+    },
+    "真实数据模型(TT100K)": {
+      "model": "C:\\Users\\loser\\WorkBuddy\\spaces\\2026_11_25_14-49-52\\traffic-sign-detection\\training\\runs\\e1_tt100k_baseline\\weights\\best.pt",
+      "split": "test",
+      "imgsz": 320,
+      "map50": 0.10537406108279455,
+      "map50_95": 0.06566391440216708,
+      "precision": 0.3099093939266699,
+      "recall": 0.19792628216744865,
+      "per_class_map50": {
+        "speed_limit_20": 0.05529213539966116,
+        "speed_limit_30": 0.09455743981112036,
+        "speed_limit_50": 0.03319966313816458,
+        "speed_limit_60": 0.057279835058019576,
+        "speed_limit_80": 0.037894376262884874,
+        "speed_limit_100": 0.129768276815676,
+        "speed_limit_120": 0.06920226386092825,
+        "prohibitory_no_entry": 0.16813138359932683,
+        "prohibitory_no_parking": 0.059658866123226996,
+        "prohibitory_no_overtaking": 0.03848253523343355,
+        "warning_curve": 0.2785831945221382,
+        "warning_pedestrian": 0.016166685018289297,
+        "mandatory_direction": 0.17106389752997309,
+        "stop": 0.004918741270171477,
+        "roundabout": 0.524295563885107,
+        "other_sign": 0.1546653572758409,
+        "blank_sign": 0.000923129947494338,
+        "error_sign": 0.002649754738845584
+      }
+    }
+  }
+}
